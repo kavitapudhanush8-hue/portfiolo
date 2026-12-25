@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dhanushportfolio-lyart.vercel.app/sitemap.xml

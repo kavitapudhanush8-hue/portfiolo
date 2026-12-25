@@ -1,100 +1,979 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#dff5e6">
-  <meta name="description" content="Kavitapu Dhanush — B.Sc. Artificial Intelligence and Machine Learning, aspiring AI/ML developer and software developer building practical applications.">
-  <meta property="og:title" content="Kavitapu Dhanush | AI/ML Developer">
-  <meta property="og:description" content="Explore the projects, skills, education and experience of Kavitapu Dhanush.">
+  <meta name="theme-color" content="#F5F2EB">
+  <meta name="description"
+    content="Kavitapu Dhanush — B.Sc. Artificial Intelligence and Machine Learning student building practical software and AI-powered applications in Vijayawada, India.">
+  <meta property="og:title" content="Kavitapu Dhanush — AI & ML Student · Developer">
+  <meta property="og:description"
+    content="Editorial developer portfolio showcasing real projects, skills, education, and experience of Kavitapu Dhanush.">
   <meta property="og:type" content="website">
-  <title>Kavitapu Dhanush | AI/ML Developer</title>
+  <meta property="og:url" content="https://dhanushportfolio-lyart.vercel.app/">
+  <title>Kavitapu Dhanush </title>
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23171717'/%3E%3Ctext x='11' y='44' font-family='Arial,sans-serif' font-weight='700' font-size='30' fill='%23F5F2EB'%3EKD%3C/text%3E%3Ccircle cx='53' cy='42' r='5' fill='%23D92D25'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-  <div class="page-grid" aria-hidden="true"></div>
-  <header class="site-header">
-    <a class="brand" href="#home" aria-label="Kavitapu Dhanush home"><span class="brand-mark">KD</span><span>Dhanush<span class="brand-dot">.</span></span></a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
-    <nav class="nav" aria-label="Main navigation">
-      <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact" class="nav-contact">Let's talk <span>↗</span></a>
-    </nav>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Minimal Page Loader -->
+  <div class="page-loader" id="page-loader" aria-hidden="true">
+    <div class="loader-inner">
+      <span class="loader-mark">KD<span class="accent">.</span></span>
+      <span class="loader-bar"><i></i></span>
+    </div>
+  </div>
+
+  <!-- SECTION 01: NAVIGATION -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#home" aria-label="Kavitapu Dhanush — Home">
+        <span class="brand-name">DHANUSH<span class="accent">.</span></span>
+        <span class="brand-sub">PERSONAL PORTFOLIO</span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Primary navigation">
+        <a href="#home" data-nav="home"><span class="nav-roll" data-label="Home">Home</span></a>
+        <a href="#about" data-nav="about"><span class="nav-roll" data-label="About">About</span></a>
+        <a href="#experience" data-nav="experience"><span class="nav-roll" data-label="Experience">Experience</span></a>
+        <a href="#skills" data-nav="skills"><span class="nav-roll" data-label="Skills">Skills</span></a>
+        <a href="#projects" data-nav="projects"><span class="nav-roll" data-label="Projects">Projects</span></a>
+        <a href="#contact" data-nav="contact"><span class="nav-roll" data-label="Contact">Contact</span></a>
+      </nav>
+
+      <div class="header-right">
+        <a class="availability" href="#contact">
+          <span class="avail-dot" aria-hidden="true"></span>
+          <span>Available for opportunities</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"
+          aria-controls="primary-nav">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
   </header>
 
-  <main>
-    <section class="hero section-wrap" id="home">
-      <div class="hero-copy reveal">
-        <p class="eyebrow"><span class="status-dot"></span> AI/ML DEVELOPER · SOFTWARE DEVELOPER</p>
-        <h1>Building useful things<br>with <span class="serif-accent">AI & code.</span></h1>
-        <p class="hero-lede">I'm <strong>Kavitapu Dhanush</strong>, an Artificial Intelligence and Machine Learning graduate interested in turning real-world problems into practical, thoughtful applications.</p>
-        <div class="hero-actions"><a class="button button-dark" href="#projects">Explore projects <span>↘</span></a><a class="text-link" href="#contact">Get in touch <span>↗</span></a></div>
-        <div class="hero-meta"><span>BASED IN VIJAYAWADA, INDIA</span><span class="meta-line"></span><span>OPEN TO ENTRY-LEVEL OPPORTUNITIES</span></div>
+  <main id="main-content">
+    <!-- SECTION 02: HERO -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-main">
+          <p class="eyebrow hero-stagger">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            AI &amp; MACHINE LEARNING STUDENT · DEVELOPER
+          </p>
+
+          <h1 class="hero-title hero-stagger" id="hero-title">
+            <span class="line"><span>I BUILD</span></span>
+            <span class="line"><span>THINGS THAT</span></span>
+            <span class="line"><span><em class="accent-text">SOLVE REAL</em></span></span>
+            <span class="line"><span>PROBLEMS<span class="accent">.</span></span></span>
+          </h1>
+
+          <div class="hero-identity hero-stagger">
+            <div class="identity-name">
+              <span class="meta-label">NAME</span>
+              <strong>KAVITAPU<br>DHANUSH</strong>
+            </div>
+            <p class="hero-intro">
+              I'm Dhanush, an AI &amp; ML student interested in building practical software and AI-powered applications.
+              I learn by experimenting, solving problems, and turning ideas into working projects.
+            </p>
+          </div>
+
+          <div class="hero-actions hero-stagger">
+            <a class="btn btn-primary" href="#projects">
+              <span>View Projects</span>
+              <span class="btn-arrow" aria-hidden="true">↘</span>
+            </a>
+            <button class="btn btn-outline" type="button" id="resume-btn">
+              <span>Download Resume</span>
+              <span class="btn-arrow" aria-hidden="true">↓</span>
+            </button>
+            <div class="hero-socials">
+              <a href="https://github.com/kavitapudhanush8-hue" target="_blank" rel="noopener noreferrer"
+                aria-label="GitHub profile">
+                GitHub <span aria-hidden="true">↗</span>
+              </a>
+              <a href="https://www.linkedin.com/in/dhanush-kavitapu-b3a1773a5/" target="_blank"
+                rel="noopener noreferrer" aria-label="LinkedIn profile">
+                LinkedIn <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-meta-strip hero-stagger">
+            <div class="meta-item">
+              <span class="meta-label">LOCATION</span>
+              <span class="meta-value">Vijayawada, India</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">CURRENTLY LEARNING</span>
+              <span class="meta-value">RAG Pipelines, FastAPI &amp; Backend Systems</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">STATUS</span>
+              <span class="meta-value">B.Sc. AI &amp; ML · Class of 2028</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-aside" aria-label="Profile showcase and status note">
+          <figure class="portrait-frame hero-reveal">
+            <div class="portrait-top">
+              <span>FIG. 01</span>
+              <span>PORTRAIT</span>
+            </div>
+            <div class="portrait-stage">
+              <img src="images/profile.jpg" alt="Portrait of Kavitapu Dhanush" width="1086" height="1448"
+                loading="eager">
+              <span class="crosshair ch-tl" aria-hidden="true"></span>
+              <span class="crosshair ch-tr" aria-hidden="true"></span>
+              <span class="crosshair ch-bl" aria-hidden="true"></span>
+              <span class="crosshair ch-br" aria-hidden="true"></span>
+            </div>
+            <figcaption class="portrait-caption">
+              <span>Kavitapu Dhanush</span>
+              <span class="mono">16°30'N · 80°38'E</span>
+            </figcaption>
+          </figure>
+
+          <div class="note-card hero-reveal" aria-live="polite">
+            <div class="note-head">
+              <span class="note-tag"><span class="accent">●</span> FIELD NOTE</span>
+              <span class="note-count" id="note-count">01 / 04</span>
+            </div>
+            <p class="note-text">
+              <span id="typewriter-text">Built AIAGriiii, an AI agricultural assistant, during my Gnanalytica
+                internship.</span><span class="caret" aria-hidden="true"></span>
+            </p>
+            <div class="note-controls">
+              <button type="button" class="note-btn" id="note-prev" aria-label="Previous note">←</button>
+              <button type="button" class="note-btn" id="note-next" aria-label="Next note">→</button>
+            </div>
+          </div>
+        </aside>
       </div>
-      <div class="hero-art reveal" aria-label="Abstract technical blueprint illustration">
-        <div class="art-top"><span>BUILD / LEARN / ITERATE</span><span>01 — 05</span></div>
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
-        <div class="core"><div class="core-inner">AI<span>+</span></div></div>
-        <span class="float-tag tag-python">PYTHON</span><span class="float-tag tag-ml">MACHINE LEARNING</span><span class="float-tag tag-data">DATA → INSIGHT</span>
-        <div class="art-coordinates">16°30' N<br>80°38' E</div>
-        <div class="art-bottom"><span>CURIOUS BY NATURE</span><span>ALWAYS LEARNING ↗</span></div>
-      </div>
-      <div class="scroll-note"><span class="scroll-line"></span> SCROLL TO EXPLORE</div>
     </section>
 
-    <section class="intro-strip"><p>Curiosity into code. Ideas into applications. <span>One project at a time.</span></p><span class="strip-index">[ PORTFOLIO — 2026 ]</span></section>
+    <!-- Editorial Index Strip -->
+    <div class="ticker-band" aria-hidden="true">
+      <div class="container ticker-inner">
+        <span><b class="accent">01</b> PYTHON &amp; DATA</span>
+        <span><b class="accent">02</b> MACHINE LEARNING</span>
+        <span><b class="accent">03</b> RAG &amp; GEN AI</span>
+        <span><b class="accent">04</b> WEB &amp; APIS</span>
+        <span>PORTFOLIO EDITION — <b id="edition-year">2026</b></span>
+      </div>
+    </div>
 
-    <section class="content-section section-wrap" id="about">
-      <div class="section-heading reveal"><p class="eyebrow">01 / A LITTLE ABOUT ME</p><h2>Learning by building.<br><span class="serif-accent">Growing with every project.</span></h2></div>
-      <div class="about-grid">
-        <div class="about-text reveal"><p class="large-copy">I enjoy exploring how technology can make everyday work simpler, smarter, and more accessible.</p><p>My foundation is in Python, machine learning, and data analysis. I’m passionate about solving real-world problems through AI, learning emerging technologies, and collaborating with people who enjoy building useful things.</p><p>From agriculture-focused AI tools to interactive applications, I like taking an idea from an early concept toward a working product.</p><a class="inline-link" href="https://github.com/kavitapudhanush8-hue" target="_blank" rel="noopener noreferrer">Explore my GitHub <span>↗</span></a></div>
-        <aside class="about-card reveal"><div class="card-label">A FEW THINGS ABOUT ME</div><div class="fact"><span class="fact-num">01</span><div><strong>Problem solver</strong><small>Interested in practical, real-world challenges.</small></div></div><div class="fact"><span class="fact-num">02</span><div><strong>Continuous learner</strong><small>Always exploring tools and ideas.</small></div></div><div class="fact"><span class="fact-num">03</span><div><strong>Team collaborator</strong><small>Clear communication and shared progress.</small></div></div><div class="about-card-foot">B.SC. ARTIFICIAL INTELLIGENCE & MACHINE LEARNING</div></aside>
+    <!-- SECTION 03: ABOUT ME -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="num">01</span> / ABOUT</p>
+          <h2 id="about-title">A LITTLE<br>ABOUT <span class="accent-text">ME.</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="lead-text">
+              I'm a B.Sc. Artificial Intelligence and Machine Learning student at KBN College, Krishna University, based
+              in Vijayawada.
+            </p>
+            <p>
+              Most of what I know comes from building things end to end — starting with a practical question, writing
+              Python code to test an idea, reading documentation when something breaks, and shipping a working version
+              people can actually try.
+            </p>
+            <p>
+              Right now I'm focused on Python development, machine learning fundamentals, data analysis, and generative
+              AI workflows such as Retrieval-Augmented Generation (RAG). I enjoy working on straightforward problems
+              where clean code and clear thinking make something genuinely useful.
+            </p>
+            <p>
+              Outside coursework, I take part in hackathons and coding events to learn from other developers and sharpen
+              how I approach unfamiliar problems under real constraints.
+            </p>
+            <a class="text-cta" href="https://github.com/kavitapudhanush8-hue" target="_blank"
+              rel="noopener noreferrer">
+              <span>Browse my repositories on GitHub</span>
+              <span class="btn-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <div class="about-side reveal">
+            <div class="workspace-plate" role="img" aria-label="Editorial note placeholder for workspace photograph">
+              <div class="plate-top">
+                <span>FIG. 02 / WORKSPACE</span>
+                <span>2024 — 2028</span>
+              </div>
+              <div class="plate-body">
+                <p class="plate-quote">“Read the docs.<br>Build the prototype.<br>Fix what breaks.”</p>
+                <span class="plate-hint">Add <code>images/workspace.jpg</code> for a genuine workspace photo.</span>
+              </div>
+            </div>
+
+            <dl class="dossier-list">
+              <div class="dossier-row">
+                <dt>Education</dt>
+                <dd>B.Sc. Artificial Intelligence &amp; Machine Learning<br><span class="muted">KBN College, Krishna
+                    University · Expected 2028</span></dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Location</dt>
+                <dd>Vijayawada, Andhra Pradesh, India</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Career Interest</dt>
+                <dd>Software Development &amp; AI/ML Entry-Level Roles</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Current Focus</dt>
+                <dd>Python, Data Analysis, FastAPI, RAG &amp; Applied ML</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="content-section skills-section" id="skills"><div class="section-wrap">
-      <div class="section-heading reveal"><p class="eyebrow">02 / TOOLKIT</p><h2>Skills I work <span class="serif-accent">with.</span></h2><p class="section-sub">A growing toolkit built through coursework, practice, and projects.</p></div>
-      <div class="skills-grid">
-        <article class="skill-card reveal"><span class="skill-index">01</span><h3>Programming</h3><div class="skill-tags"><span>Python</span></div><p>Programming fundamentals and application development.</p></article>
-        <article class="skill-card reveal"><span class="skill-index">02</span><h3>Data & Analysis</h3><div class="skill-tags"><span>NumPy</span><span>Pandas</span><span>Matplotlib</span><span>Seaborn</span></div><p>Working with data, analysis, and visualization.</p></article>
-        <article class="skill-card reveal"><span class="skill-index">03</span><h3>AI & Machine Learning</h3><div class="skill-tags"><span>Machine Learning</span><span>AI fundamentals</span></div><p>Exploring models and AI-powered problem solving.</p></article>
-        <article class="skill-card reveal"><span class="skill-index">04</span><h3>Tools & Workflow</h3><div class="skill-tags"><span>Git</span><span>GitHub</span><span>Cursor AI</span><span>ChatGPT</span><span>Antigravity</span><span>Cloud platforms</span></div><p>Version control and modern development tools.</p></article>
-      </div>
-      <div class="soft-skills reveal"><span class="eyebrow">HOW I WORK</span><span>Communication</span><i></i><span>Active performer</span><i></i><span>Quick learner</span><i></i><span>Team collaboration</span><i></i><span>English · Telugu</span></div>
-    </div></section>
+    <!-- SECTION 04: EXPERIENCE -->
+    <section class="section section-alt" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="num">02</span> / EXPERIENCE</p>
+          <h2 id="experience-title">WHERE I'VE<br>BEEN <span class="accent-text">BUILDING.</span></h2>
+        </div>
 
-    <section class="content-section section-wrap" id="projects">
-      <div class="section-heading project-heading reveal"><div><p class="eyebrow">03 / SELECTED WORK</p><h2>Projects with a <span class="serif-accent">purpose.</span></h2></div><p class="section-sub">A selection of applications and experiments I've been building.</p></div>
-      <div class="projects-list">
-        <article class="project-card featured reveal"><div class="project-visual has-image agri-visual"><img src="images/aiagriiii.jpg" alt="AIAGriiii agricultural assistant dashboard preview" loading="lazy"></div><div class="project-info"><div class="project-topline"><span>AI · FASTAPI · COMPUTER VISION</span><span>01</span></div><h3>AIAGriiii <span>— AI Agricultural Assistant</span></h3><p>A mobile-first agriculture platform designed to support farmers with plant disease detection from leaf images, treatment and fertilizer recommendations, weather alerts, and market prices. Built with Python FastAPI, TensorFlow/Keras (MobileNetV2), PostgreSQL, JWT authentication, and Docker.</p><div class="project-links"><a href="https://aiagriiii-3.onrender.com" target="_blank" rel="noopener noreferrer">Live demo <span>↗</span></a><a href="https://github.com/kavitapudhanush8-hue/AIAGriiii" target="_blank" rel="noopener noreferrer">GitHub repo <span>↗</span></a></div></div></article>
-        <article class="project-card reveal"><div class="project-visual has-image rag-visual"><img src="images/agri-rag-bot.jpg" alt="Agri RAG Bot AI assistant illustration with farmer and smartphone" loading="lazy"></div><div class="project-info"><div class="project-topline"><span>RAG · AGRICULTURE · CHATBOT</span><span>02</span></div><h3>Agri RAG Bot</h3><p>A Retrieval-Augmented Generation chatbot that answers agriculture-related questions by retrieving relevant information from documents before generating a response.</p><div class="project-links"><a href="https://agre-rag-bot-1.onrender.com" target="_blank" rel="noopener noreferrer">Live demo <span>↗</span></a></div></div></article>
-        <article class="project-card reveal"><div class="project-visual has-image per-visual"><img src="images/perai.jpg" alt="PerAI personal AI assistant interface preview" loading="lazy"></div><div class="project-info"><div class="project-topline"><span>PYTHON · DOCKER · WEB APP</span><span>03</span></div><h3>PerAI <span>— Personal AI Assistant</span></h3><p>A Python web application for everyday AI interactions, with a template-based interface and file-upload support. Containerized with Docker and deployed on Render.</p><div class="project-links"><a href="https://perai-qqdz.onrender.com" target="_blank" rel="noopener noreferrer">Live demo <span>↗</span></a><a href="https://github.com/kavitapudhanush8-hue/PerAI" target="_blank" rel="noopener noreferrer">GitHub repo <span>↗</span></a></div></div></article>
-        <article class="project-card reveal"><div class="project-visual has-image asther-visual"><img src="images/asther.jpg" alt="Asther safety network, emergency SOS, and AI Guardian app preview" loading="lazy"></div><div class="project-info"><div class="project-topline"><span>SAFETY · WEB APPLICATION</span><span>04</span></div><h3>Asther</h3><p>A safety-focused application concept centered on emergency support, SOS assistance, trusted contacts, and location sharing.</p><div class="project-links"><a href="https://asther-8ylp.onrender.com" target="_blank" rel="noopener noreferrer">Live demo <span>↗</span></a></div></div></article>
-        <article class="project-card reveal"><div class="project-visual has-image game-visual"><img src="images/rock-paper-scissors.jpg" alt="Rock Paper Scissors neon hand gestures game preview" loading="lazy"></div><div class="project-info"><div class="project-topline"><span>JAVASCRIPT · INTERACTION · UI</span><span>05</span></div><h3>Rock Paper Scissors Game</h3><p>An interactive browser-based game showcasing front-end logic, user interaction, and UI design fundamentals.</p><div class="project-links"><a href="https://rock-paper-sessior-game-1.onrender.com" target="_blank" rel="noopener noreferrer">Live demo <span>↗</span></a></div></div></article>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-meta">
+              <span class="timeline-badge">30 DAYS</span>
+              <span class="timeline-org">Gnanalytica</span>
+              <span class="timeline-status"><span class="status-square" aria-hidden="true"></span>Internship Completed ·
+                Live Project</span>
+            </div>
+
+            <div class="timeline-body">
+              <div class="timeline-header">
+                <div>
+                  <h3>Build with AI Internship</h3>
+                  <p class="timeline-sub">Project Focus: <strong>AIAGriiii — AI Agricultural Assistant</strong></p>
+                </div>
+                <span class="tag tag-accent">INTERNSHIP</span>
+              </div>
+
+              <div class="exp-grid">
+                <div class="exp-block">
+                  <h4>Responsibilities</h4>
+                  <ul>
+                    <li>Completed a 30-day internship centered on practical Artificial Intelligence fundamentals.</li>
+                    <li>Practiced structured problem solving and workflow building using modern AI-assisted development
+                      tools.</li>
+                    <li>Documented progress and pushed code iterations via GitHub.</li>
+                  </ul>
+                </div>
+
+                <div class="exp-block">
+                  <h4>Project Contributions</h4>
+                  <ul>
+                    <li>Built <strong>AIAGriiii</strong>, a mobile-first agricultural assistant for plant disease
+                      detection from leaf images, treatment and fertilizer recommendations, weather alerts, and market
+                      prices.</li>
+                    <li>Integrated Python FastAPI endpoints, TensorFlow/Keras (MobileNetV2) inference, PostgreSQL
+                      storage, JWT authentication, and Docker packaging.</li>
+                  </ul>
+                </div>
+
+                <div class="exp-block">
+                  <h4>Deliverables &amp; Status</h4>
+                  <ul>
+                    <li>Finished 30-day internship exercises and hands-on learning milestones.</li>
+                    <li>Deployed <strong>AIAGriiii</strong> live on Render (<a class="link-inline"
+                        href="https://aiagriiii-3.onrender.com" target="_blank" rel="noopener noreferrer">Live Demo
+                        <span>↗</span></a> · <a class="link-inline"
+                        href="https://github.com/kavitapudhanush8-hue/AIAGriiii" target="_blank"
+                        rel="noopener noreferrer">GitHub <span>↗</span></a>).</li>
+                  </ul>
+                </div>
+
+                <div class="exp-block">
+                  <h4>Technologies &amp; Tools</h4>
+                  <div class="chip-row">
+                    <span class="chip">Python</span>
+                    <span class="chip">FastAPI</span>
+                    <span class="chip">PostgreSQL</span>
+                    <span class="chip">Docker</span>
+                    <span class="chip">GitHub</span>
+                    <span class="chip">Cursor</span>
+                    <span class="chip">ChatGPT</span>
+                    <span class="chip">Antigravity</span>
+                    <span class="chip">Cloud Platform</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
       </div>
-      <p class="project-footnote">Project descriptions reflect the information currently available. Live demos and repository links open externally.</p>
     </section>
 
-    <section class="content-section experience-section" id="experience"><div class="section-wrap">
-      <div class="section-heading reveal"><p class="eyebrow">04 / EXPERIENCE</p><h2>Learning through <span class="serif-accent">hands-on work.</span></h2></div>
-      <div class="experience-item reveal"><div class="experience-date">30 DAYS</div><div class="experience-main"><div class="experience-top"><h3>Agricultural AI Assistant — AI Intern</h3><span class="experience-type">INTERNSHIP</span></div><p class="company">Gnanalytica</p><p>Completed a 30-day AI internship focused on Artificial Intelligence fundamentals. Worked on practical exercises and gained hands-on experience with AI tools and real-world problem-solving techniques.</p><div class="skill-tags"><span>Cursor AI</span><span>ChatGPT</span><span>Antigravity</span><span>Cloud Platform</span><span>Python</span><span>GitHub</span></div></div></div>
-    </div></section>
+    <!-- SECTION 05: OPEN TO OPPORTUNITIES -->
+    <section class="section section-dark" id="opportunities" aria-labelledby="opportunities-title">
+      <div class="container">
+        <div class="opp-top reveal">
+          <div>
+            <p class="eyebrow eyebrow-dark"><span class="num">03</span> / OPEN TO OPPORTUNITIES</p>
+            <h2 id="opportunities-title">LET'S BUILD<br>SOMETHING<br><span class="accent-text">USEFUL.</span></h2>
+          </div>
+          <div class="opp-copy">
+            <p>
+              I'm interested in opportunities where I can learn, contribute, and build useful software alongside a team.
+            </p>
+            <p class="opp-note">
+              Looking for entry-level roles, internships, and collaborative student or open-source builds.
+            </p>
+            <a class="btn btn-red" href="#contact">
+              <span>Start a Conversation</span>
+              <span class="btn-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
 
-    <section class="content-section section-wrap" id="education"><div class="section-heading reveal"><p class="eyebrow">05 / EDUCATION</p><h2>My learning <span class="serif-accent">journey.</span></h2></div>
-      <div class="education-list">
-        <article class="education-row reveal"><span class="edu-year">2028</span><div><h3>B.Sc. Artificial Intelligence & Machine Learning</h3><p>KBN College · Krishna University</p></div><strong>74.3%</strong></article>
-        <article class="education-row reveal"><span class="edu-year">2024</span><div><h3>Intermediate — MPC</h3><p>Sri Vishnu Junior College · Board of Intermediate Education, AP</p></div><strong>79.1%</strong></article>
-        <article class="education-row reveal"><span class="edu-year">2022</span><div><h3>Secondary School Certificate (SSC)</h3><p>St. Ann's English Medium High School · Board of Secondary Education, AP</p></div><strong>64.83%</strong></article>
+        <div class="opp-grid">
+          <div class="opp-card reveal">
+            <span class="opp-num">01</span>
+            <h3>AI / ML Applications</h3>
+            <p>Applied prototypes built with Python, data analysis, computer vision fundamentals, and document-grounded
+              RAG chatbots.</p>
+          </div>
+          <div class="opp-card reveal">
+            <span class="opp-num">02</span>
+            <h3>Python Development</h3>
+            <p>Clean application logic, REST API endpoints with FastAPI, data preparation workflows, and Dockerized
+              deployments.</p>
+          </div>
+          <div class="opp-card reveal">
+            <span class="opp-num">03</span>
+            <h3>Web Application Development</h3>
+            <p>Responsive, accessible interfaces and interactive browser applications with clean HTML, CSS, and
+              JavaScript.</p>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="content-section achievement-section"><div class="section-wrap achievement-grid"><div class="section-heading reveal"><p class="eyebrow">06 / RECOGNITION</p><h2>Milestones & <span class="serif-accent">participation.</span></h2></div><div class="awards-list reveal"><div class="award"><span class="award-star">✳</span><div><strong>Winner — Code Triathlon</strong><p>Scientia 2026 · Andhra Loyola College</p></div><span class="award-year">2026</span></div><div class="award"><span class="award-star">↗</span><div><strong>Ideaquest — Certificate of Participation</strong><p>KBN College</p></div><span class="award-year">2026</span></div><div class="award"><span class="award-star">↗</span><div><strong>Code Spark India — Certificate of Participation</strong><p>KBN College</p></div><span class="award-year">2025</span></div><div class="award"><span class="award-star">↗</span><div><strong>Mind Sprint National Level Hackathon — Certificate of Participation</strong><p>PSCMR College of Engineering and Technology</p></div><span class="award-year">2025</span></div></div></div></section>
+    <!-- SECTION 06: TECH STACK -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-head section-head-split reveal">
+          <div>
+            <p class="eyebrow"><span class="num">04</span> / TECH STACK</p>
+            <h2 id="skills-title">TOOLS I<br>WORK <span class="accent-text">WITH.</span></h2>
+          </div>
+          <p class="section-note">
+            Grouped honestly by how I use each tool in coursework and projects — no fake progress bars or arbitrary
+            percentages. Hover or select any tool to read how I use it.
+          </p>
+        </div>
 
-    <section class="contact-section section-wrap" id="contact"><div class="contact-panel reveal"><p class="eyebrow">07 / CONTACT</p><h2>Have an idea?<br><span class="serif-accent">Let's build something.</span></h2><p>I'm interested in entry-level Software Developer and AI/ML opportunities, collaborations, and conversations about useful technology.</p><a class="button button-light" href="mailto:kavitapu8@gmail.com">Say hello <span>↗</span></a><div class="contact-details"><a href="mailto:kavitapu8@gmail.com">kavitapu8@gmail.com</a><a href="tel:+916281819345">+91 6281819345</a><span>Vijayawada, Andhra Pradesh</span></div></div></section>
+        <div class="stack-table" role="region" aria-label="Categorized technology stack">
+          <div class="stack-row reveal">
+            <div class="stack-cat">
+              <span class="num">01</span>
+              <h3>Programming</h3>
+            </div>
+            <div class="stack-items">
+              <button class="stack-chip" type="button" data-tool="Python" data-level="Core"
+                data-desc="Primary language for data analysis, FastAPI backends, RAG experiments, and ML coursework.">Python</button>
+            </div>
+          </div>
+
+          <div class="stack-row reveal">
+            <div class="stack-cat">
+              <span class="num">02</span>
+              <h3>Data Analysis</h3>
+            </div>
+            <div class="stack-items">
+              <button class="stack-chip" type="button" data-tool="NumPy" data-level="Working"
+                data-desc="Numerical arrays, basic preprocessing, and math operations for ML scripts.">NumPy</button>
+              <button class="stack-chip" type="button" data-tool="Pandas" data-level="Working"
+                data-desc="Loading, cleaning, filtering, and inspecting tabular datasets.">Pandas</button>
+              <button class="stack-chip" type="button" data-tool="Matplotlib" data-level="Working"
+                data-desc="Creating straightforward charts to inspect distributions and trends.">Matplotlib</button>
+              <button class="stack-chip" type="button" data-tool="Seaborn" data-level="Working"
+                data-desc="Cleaner statistical plots and quick exploratory visual checks.">Seaborn</button>
+            </div>
+          </div>
+
+          <div class="stack-row reveal">
+            <div class="stack-cat">
+              <span class="num">03</span>
+              <h3>AI / Machine Learning</h3>
+            </div>
+            <div class="stack-items">
+              <button class="stack-chip" type="button" data-tool="Machine Learning Fundamentals" data-level="Coursework"
+                data-desc="Core supervised learning concepts, model evaluation, and dataset preparation.">ML
+                Fundamentals</button>
+              <button class="stack-chip" type="button" data-tool="Generative AI" data-level="Exploring"
+                data-desc="Building practical LLM-assisted applications and prompt-driven workflows.">Generative
+                AI</button>
+              <button class="stack-chip" type="button" data-tool="RAG" data-level="Project Use"
+                data-desc="Document retrieval paired with generation for grounded answers in Agri RAG Bot.">RAG</button>
+            </div>
+          </div>
+
+          <div class="stack-row reveal">
+            <div class="stack-cat">
+              <span class="num">04</span>
+              <h3>Backend</h3>
+            </div>
+            <div class="stack-items">
+              <button class="stack-chip" type="button" data-tool="FastAPI" data-level="Project Use"
+                data-desc="API endpoints, JWT authentication, and serving inference logic in AIAGriiii.">FastAPI</button>
+            </div>
+          </div>
+
+          <div class="stack-row reveal">
+            <div class="stack-cat">
+              <span class="num">05</span>
+              <h3>Tools &amp; Workflow</h3>
+            </div>
+            <div class="stack-items">
+              <button class="stack-chip" type="button" data-tool="Git" data-level="Daily"
+                data-desc="Tracking commits, managing branches, and keeping project history organized.">Git</button>
+              <button class="stack-chip" type="button" data-tool="GitHub" data-level="Daily"
+                data-desc="Hosting repositories and connecting static sites and apps for deployment.">GitHub</button>
+              <button class="stack-chip" type="button" data-tool="Docker" data-level="Project Use"
+                data-desc="Containerizing Python web apps like AIAGriiii and PerAI for Render deployment.">Docker</button>
+              <button class="stack-chip" type="button" data-tool="Cursor" data-level="Daily"
+                data-desc="AI-assisted editor used to iterate, refactor, and debug faster.">Cursor</button>
+              <button class="stack-chip" type="button" data-tool="Antigravity" data-level="Workflow"
+                data-desc="Used during my Gnanalytica internship and project development.">Antigravity</button>
+              <button class="stack-chip" type="button" data-tool="ChatGPT" data-level="Workflow"
+                data-desc="Debugging companion, concept explanation, and drafting assistance.">ChatGPT</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-inspector reveal" id="stack-inspector" aria-live="polite">
+          <div class="inspector-meta">
+            <span class="num" id="inspector-level">HOW I USE IT</span>
+            <strong id="inspector-title">Select or hover a technology above</strong>
+          </div>
+          <p id="inspector-desc">Each label includes an honest summary of where I've used it across coursework,
+            internships, or deployed projects.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 07: PROJECTS -->
+    <section class="section section-alt" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-head section-head-split reveal">
+          <div>
+            <p class="eyebrow"><span class="num">05</span> / SELECTED WORK</p>
+            <h2 id="projects-title">THINGS I'VE<br><span class="accent-text">ACTUALLY BUILT.</span></h2>
+          </div>
+          <p class="section-note">
+            Deployed apps and active builds. Select <strong>View Case Study</strong> on any project to expand the
+            problem statement, my contribution, challenges, and links.
+          </p>
+        </div>
+
+        <div class="projects-list">
+          <!-- 01: AIAGriiii -->
+          <article class="project-row reveal">
+            <div class="project-media media-contain media-agri">
+              <img src="images/aiagriiii.jpg" alt="AIAGriiii agricultural assistant dashboard preview" width="1024"
+                height="1024" loading="lazy">
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-num">01</span>
+                <span class="tag tag-accent">INTERNSHIP · LIVE DEPLOYED</span>
+              </div>
+              <h3>AIAGriiii</h3>
+              <p class="project-summary">
+                A mobile-first agricultural assistant designed to help farmers identify plant diseases from leaf photos
+                and check treatment suggestions, weather alerts, and market prices.
+              </p>
+              <div class="chip-row">
+                <span class="chip">Python</span>
+                <span class="chip">FastAPI</span>
+                <span class="chip">TensorFlow / MobileNetV2</span>
+                <span class="chip">PostgreSQL</span>
+                <span class="chip">Docker</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-dark btn-sm case-btn" type="button" data-project="aiagriiii">
+                  <span>View Case Study</span>
+                  <span class="btn-arrow" aria-hidden="true">+</span>
+                </button>
+                <a class="link-inline" href="https://aiagriiii-3.onrender.com" target="_blank"
+                  rel="noopener noreferrer">Live Demo <span aria-hidden="true">↗</span></a>
+                <a class="link-inline" href="https://github.com/kavitapudhanush8-hue/AIAGriiii" target="_blank"
+                  rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 02: Agri RAG Bot -->
+          <article class="project-row project-row-reverse reveal">
+            <div class="project-media media-cover">
+              <img src="images/agri-rag-bot.jpg" alt="Agri RAG Bot visual featuring a farmer and AI chatbot interface"
+                width="1200" height="630" loading="lazy">
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-num">02</span>
+                <span class="tag">LIVE DEPLOYED</span>
+              </div>
+              <h3>Agri RAG Bot</h3>
+              <p class="project-summary">
+                A Retrieval-Augmented Generation chatbot that looks up relevant agriculture document chunks before
+                generating an answer, keeping replies grounded in source material.
+              </p>
+              <div class="chip-row">
+                <span class="chip">RAG</span>
+                <span class="chip">Embeddings</span>
+                <span class="chip">Python</span>
+                <span class="chip">Chatbot</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-dark btn-sm case-btn" type="button" data-project="agrirag">
+                  <span>View Case Study</span>
+                  <span class="btn-arrow" aria-hidden="true">+</span>
+                </button>
+                <a class="link-inline" href="https://agre-rag-bot-1.onrender.com" target="_blank"
+                  rel="noopener noreferrer">Live Demo <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03: PerAI -->
+          <article class="project-row reveal">
+            <div class="project-media media-contain media-perai">
+              <img src="images/perai.jpg" alt="PerAI personal AI assistant interface preview" width="1600" height="1200"
+                loading="lazy">
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-num">03</span>
+                <span class="tag">LIVE DEPLOYED</span>
+              </div>
+              <h3>PerAI</h3>
+              <p class="project-summary">
+                A Python web application for everyday AI interactions featuring a template-based interface and
+                file-upload support, packaged with Docker and hosted on Render.
+              </p>
+              <div class="chip-row">
+                <span class="chip">Python</span>
+                <span class="chip">Web App</span>
+                <span class="chip">Docker</span>
+                <span class="chip">File Upload</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-dark btn-sm case-btn" type="button" data-project="perai">
+                  <span>View Case Study</span>
+                  <span class="btn-arrow" aria-hidden="true">+</span>
+                </button>
+                <a class="link-inline" href="https://perai-qqdz.onrender.com" target="_blank"
+                  rel="noopener noreferrer">Live Demo <span aria-hidden="true">↗</span></a>
+                <a class="link-inline" href="https://github.com/kavitapudhanush8-hue/PerAI" target="_blank"
+                  rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04: ASTHER -->
+          <article class="project-row project-row-reverse reveal">
+            <div class="project-media media-contain media-asther">
+              <img src="images/asther.jpg"
+                alt="ASTHER safety app preview showing Safety Network, Emergency SOS, and AI Guardian screens"
+                width="1400" height="1328" loading="lazy">
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-num">04</span>
+                <span class="tag">LIVE DEPLOYED</span>
+              </div>
+              <h3>ASTHER</h3>
+              <p class="project-summary">
+                A safety-focused web application concept built around quick emergency SOS assistance, trusted contacts,
+                and location-sharing workflows.
+              </p>
+              <div class="chip-row">
+                <span class="chip">Safety App</span>
+                <span class="chip">Web Application</span>
+                <span class="chip">Emergency SOS</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-dark btn-sm case-btn" type="button" data-project="asther">
+                  <span>View Case Study</span>
+                  <span class="btn-arrow" aria-hidden="true">+</span>
+                </button>
+                <a class="link-inline" href="https://asther-8ylp.onrender.com" target="_blank"
+                  rel="noopener noreferrer">Live Demo <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05: Rock Paper Scissors -->
+          <article class="project-row reveal">
+            <div class="project-media media-cover media-game">
+              <img src="images/rock-paper-scissors.jpg"
+                alt="Rock Paper Scissors interactive game neon hand gestures graphic" width="800" height="450"
+                loading="lazy">
+            </div>
+            <div class="project-content">
+              <div class="project-meta">
+                <span class="project-num">05</span>
+                <span class="tag">LIVE DEPLOYED</span>
+              </div>
+              <h3>Rock Paper Scissors Game</h3>
+              <p class="project-summary">
+                An interactive browser-based game built to practice core JavaScript game logic, state handling, and
+                clean user interaction.
+              </p>
+              <div class="chip-row">
+                <span class="chip">HTML</span>
+                <span class="chip">CSS</span>
+                <span class="chip">JavaScript</span>
+                <span class="chip">UI Logic</span>
+              </div>
+              <div class="project-actions">
+                <button class="btn btn-dark btn-sm case-btn" type="button" data-project="rps">
+                  <span>View Case Study</span>
+                  <span class="btn-arrow" aria-hidden="true">+</span>
+                </button>
+                <a class="link-inline" href="https://rock-paper-sessior-game-1.onrender.com" target="_blank"
+                  rel="noopener noreferrer">Live Demo <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="projects-footnote">
+          Note: All deployed app links open externally on Render. No fabricated screenshots or unverified URLs are
+          listed.
+        </p>
+      </div>
+    </section>
+
+    <!-- SECTION 08: ACHIEVEMENTS & CERTIFICATE GALLERY -->
+    <section class="section" id="achievements" aria-labelledby="achievements-title">
+      <div class="container">
+        <div class="section-head section-head-split reveal">
+          <div>
+            <p class="eyebrow"><span class="num">06</span> / ACHIEVEMENTS</p>
+            <h2 id="achievements-title">MILESTONES<br>ALONG THE <span class="accent-text">WAY.</span></h2>
+          </div>
+          <p class="section-note">
+            Hackathons and technical events I've participated in. Select any certificate card to open a larger preview.
+          </p>
+        </div>
+
+        <div class="cert-grid">
+          <button class="cert-card cert-winner reveal" type="button" data-cert="triathlon">
+            <div class="cert-top">
+              <span class="tag tag-accent">1ST PRIZE · WINNER</span>
+              <span class="mono">2026</span>
+            </div>
+            <div class="cert-visual cert-has-img">
+              <img src="images/certificates/code-triathlon.jpg"
+                alt="Scientia 2K26 Code Triathlon First Prize certificate awarded to K. Dhanush" width="1600"
+                height="1101" loading="lazy">
+            </div>
+            <div class="cert-info">
+              <h3>Code Triathlon Winner</h3>
+              <p>Scientia 2K26 · Andhra Loyola College, Vijayawada</p>
+            </div>
+          </button>
+
+          <button class="cert-card reveal" type="button" data-cert="codespark">
+            <div class="cert-top">
+              <span class="tag">PARTICIPATION</span>
+              <span class="mono">AUG 2025</span>
+            </div>
+            <div class="cert-visual cert-has-img">
+              <img src="images/certificates/code-spark-india.jpg"
+                alt="Code Spark India 2025 Certificate of Participation awarded to K. Dhanush" width="1600"
+                height="1130" loading="lazy">
+            </div>
+            <div class="cert-info">
+              <h3>Code Spark India 2025</h3>
+              <p>2-Day National Hackathon · KBN College, Vijayawada</p>
+            </div>
+          </button>
+
+          <button class="cert-card reveal" type="button" data-cert="mindsprint">
+            <div class="cert-top">
+              <span class="tag">PARTICIPATION</span>
+              <span class="mono">DEC 2025</span>
+            </div>
+            <div class="cert-visual cert-has-img">
+              <img src="images/certificates/mind-sprint.jpg"
+                alt="Mind Sprint 2K25 36-Hour National Level Hackathon certificate awarded to K. Dhanush" width="1598"
+                height="1102" loading="lazy">
+            </div>
+            <div class="cert-info">
+              <h3>Mind Sprint 2K25 Hackathon</h3>
+              <p>36-Hr National Hackathon · PSCMR College, Vijayawada</p>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 09: EDUCATION -->
+    <section class="section section-alt" id="education" aria-labelledby="education-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="num">07</span> / EDUCATION</p>
+          <h2 id="education-title">ACADEMIC<br><span class="accent-text">FOUNDATION.</span></h2>
+        </div>
+
+        <div class="edu-list">
+          <article class="edu-row reveal">
+            <div class="edu-period">
+              <span class="mono">2024 — 2028</span>
+              <span class="edu-tag">CURRENTLY PURSUING</span>
+            </div>
+            <div class="edu-main">
+              <h3>B.Sc. Artificial Intelligence &amp; Machine Learning</h3>
+              <p>KBN College · Krishna University</p>
+            </div>
+            <div class="edu-score">
+              <span class="meta-label">SCORE</span>
+              <strong>74.3%</strong>
+            </div>
+          </article>
+
+          <article class="edu-row reveal">
+            <div class="edu-period">
+              <span class="mono">2022 — 2024</span>
+              <span class="edu-tag">COMPLETED</span>
+            </div>
+            <div class="edu-main">
+              <h3>Intermediate — MPC</h3>
+              <p>Sri Vishnu Junior College · Board of Intermediate Education, AP</p>
+            </div>
+            <div class="edu-score">
+              <span class="meta-label">SCORE</span>
+              <strong>79.1%</strong>
+            </div>
+          </article>
+
+          <article class="edu-row reveal">
+            <div class="edu-period">
+              <span class="mono">2022</span>
+              <span class="edu-tag">COMPLETED</span>
+            </div>
+            <div class="edu-main">
+              <h3>Secondary School Certificate (SSC)</h3>
+              <p>St. Ann's English Medium High School · Board of Secondary Education, AP</p>
+            </div>
+            <div class="edu-score">
+              <span class="meta-label">SCORE</span>
+              <strong>64.83%</strong>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 10: CONTACT -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="num">08</span> / CONTACT</p>
+          <h2 id="contact-title">HAVE A PROJECT<br>OR AN <span class="accent-text">IDEA?</span></h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <p class="lead-text">
+              I'm always interested in connecting with people who enjoy building useful things and exploring technology.
+            </p>
+            <p class="muted">
+              Whether it's an entry-level role, an internship, a project collaboration, or just a quick technical
+              conversation, feel free to send a note.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-item">
+                <span class="meta-label">EMAIL</span>
+                <div class="email-row">
+                  <a href="mailto:kavitapu8@gmail.com">kavitapu8@gmail.com</a>
+                  <button type="button" class="copy-btn" id="copy-email" data-copy="kavitapu8@gmail.com">Copy</button>
+                </div>
+              </div>
+              <div class="contact-item">
+                <span class="meta-label">PHONE</span>
+                <a href="tel:+916281819345">+91 6281819345</a>
+              </div>
+              <div class="contact-item">
+                <span class="meta-label">LOCATION</span>
+                <span>Vijayawada, Andhra Pradesh, India</span>
+              </div>
+              <div class="contact-item">
+                <span class="meta-label">SOCIAL</span>
+                <div class="contact-socials">
+                  <a href="https://github.com/kavitapudhanush8-hue" target="_blank" rel="noopener noreferrer">GitHub
+                    ↗</a>
+                  <a href="https://www.linkedin.com/in/dhanush-kavitapu-b3a1773a5/" target="_blank"
+                    rel="noopener noreferrer">LinkedIn ↗</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="name">Name <span class="accent">*</span></label>
+                <input id="name" name="name" type="text" placeholder="Your name" required autocomplete="name">
+                <span class="field-error" id="error-name" role="alert"></span>
+              </div>
+              <div class="field">
+                <label for="email">Email <span class="accent">*</span></label>
+                <input id="email" name="email" type="email" placeholder="you@example.com" required autocomplete="email">
+                <span class="field-error" id="error-email" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="subject">Subject <span class="accent">*</span></label>
+              <input id="subject" name="subject" type="text" placeholder="Opportunity, collaboration, or question"
+                required>
+              <span class="field-error" id="error-subject" role="alert"></span>
+            </div>
+
+            <div class="field">
+              <label for="message">Message <span class="accent">*</span></label>
+              <textarea id="message" name="message" rows="5" placeholder="Write a brief message..." required></textarea>
+              <span class="field-error" id="error-message" role="alert"></span>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn btn-primary" type="submit" id="submit-btn">
+                <span id="submit-label">Send Message</span>
+                <span class="btn-arrow" aria-hidden="true">↗</span>
+              </button>
+              <span class="form-hint">Opens your email client with the message pre-filled (no server backend connected
+                yet).</span>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer class="site-footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">KD</span><span>Dhanush<span class="brand-dot">.</span></span></a><span>Designed & built with curiosity.</span><div class="footer-links"><a href="https://github.com/kavitapudhanush8-hue" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/dhanush-kavitapu-b3a1773a5/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><span>© <span id="year"></span></span></div></footer>
+
+  <!-- SECTION 11: FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-intro">
+          <strong class="footer-brand">Dhanush<span class="accent">.</span></strong>
+          <p>Always learning, one working project at a time.</p>
+        </div>
+        <div class="footer-col">
+          <span class="meta-label">NAVIGATE</span>
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-col">
+          <span class="meta-label">CONNECT</span>
+          <a href="https://github.com/kavitapudhanush8-hue" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/dhanush-kavitapu-b3a1773a5/" target="_blank"
+            rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="mailto:kavitapu8@gmail.com">kavitapu8@gmail.com</a>
+        </div>
+      </div>
+
+      <div class="footer-wordmark" aria-hidden="true">
+        DHANUSH<span class="accent">.</span>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Kavitapu Dhanush</span>
+        <span>Vijayawada, India</span>
+        <a class="back-top" href="#home">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-panel">
+      <div class="modal-head">
+        <span class="eyebrow" id="modal-kicker">CASE STUDY</span>
+        <button class="modal-close" type="button" id="project-modal-close" aria-label="Close project details">Close
+          ×</button>
+      </div>
+      <div class="modal-body" id="project-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Certificate Lightbox Modal -->
+  <div class="modal-backdrop" id="cert-modal" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title" hidden>
+    <div class="modal-panel modal-panel-sm">
+      <div class="modal-head">
+        <span class="eyebrow" id="cert-modal-kicker">CERTIFICATE PREVIEW</span>
+        <button class="modal-close" type="button" id="cert-modal-close" aria-label="Close certificate preview">Close
+          ×</button>
+      </div>
+      <div class="modal-body" id="cert-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Resume Notice Modal -->
+  <div class="modal-backdrop" id="resume-modal" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title"
+    hidden>
+    <div class="modal-panel modal-panel-sm">
+      <div class="modal-head">
+        <span class="eyebrow">RESUME</span>
+        <button class="modal-close" type="button" id="resume-modal-close" aria-label="Close resume dialog">Close
+          ×</button>
+      </div>
+      <div class="modal-body">
+        <h3 id="resume-modal-title" class="modal-heading">Resume PDF not yet uploaded</h3>
+        <p>A PDF file isn't attached in the repository yet, so there's no broken download link. You can email me
+          directly to request the latest copy.</p>
+        <p class="modal-note">To enable one-click downloads later, add your file as <code>resume.pdf</code> in the
+          project root folder.</p>
+        <div class="modal-actions">
+          <a class="btn btn-primary"
+            href="mailto:kavitapu8@gmail.com?subject=Resume%20Request%20-%20Kavitapu%20Dhanush">
+            <span>Request via Email</span>
+            <span class="btn-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <script src="script.js"></script>
 </body>
+
 </html>
